@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tasbeh Counter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="tasbeh-card">
+    <p class="tasbeh-title">Tasbeh Counter</p>
+
+    <div class="count-circle">
+      <div class="count-number" id="count">0</div>
+      <div class="count-sub">ذکر / zikr</div>
+    </div>
+
+    <div class="btn-row">
+      <button class="btn btn-dec" onclick="change(-1)">−</button>
+      <button class="btn btn-inc" onclick="change(1)">+</button>
+      <button class="btn btn-reset" onclick="reset()">↺</button>
+    </div>
+
+    <div class="btn-labels">
+      <span class="w54">Kam</span>
+      <span class="w72">Zyada</span>
+      <span class="w54">Reset</span>
+    </div>
+
+    <div class="session-info">
+      Aaj ka total: <span id="session">0</span> dafa
+    </div>
+  </div>
+<script src="./app.js"></script>
+
+</body>
+</html>

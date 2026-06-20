@@ -1,0 +1,138 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0f0f1a;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: sans-serif;
+}
+
+.tasbeh-card {
+  background: #1a1a2e;
+  border: 0.5px solid #2a2a4a;
+  border-radius: 20px;
+  padding: 2.5rem 2rem;
+  width: 320px;
+  text-align: center;
+}
+
+.tasbeh-title {
+  font-size: 14px;
+  color: #888;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 1.5rem;
+}
+
+.count-circle {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  background: #16213e;
+  border: 2px solid #4a4a8a;
+  margin: 0 auto 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.count-number {
+  font-size: 52px;
+  font-weight: 500;
+  color: #c8b8f5;
+  line-height: 1;
+}
+
+.count-sub {
+  font-size: 11px;
+  color: #666;
+  margin-top: 4px;
+}
+
+.btn-row {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.btn {
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: transform 0.1s;
+}
+
+.btn:active {
+  transform: scale(0.95);
+}
+
+.btn-dec {
+  width: 54px;
+  height: 54px;
+  background: #2a2a4a;
+  color: #a0a0c0;
+  font-size: 22px;
+  border-radius: 50%;
+}
+
+.btn-dec:hover {
+  background: #33335a;
+  color: #ccc;
+}
+
+.btn-inc {
+  width: 72px;
+  height: 72px;
+  background: linear-gradient(135deg, #6c5ce7, #a29bfe);
+  color: #fff;
+  font-size: 30px;
+  border-radius: 50%;
+}
+
+.btn-reset {
+  width: 54px;
+  height: 54px;
+  background: #2a1a1a;
+  color: #c0707080;
+  font-size: 18px;
+  border-radius: 50%;
+}
+
+.btn-reset:hover {
+  color: #e07070;
+  background: #3a1a1a;
+}
+
+.btn-labels {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-top: 8px;
+}
+
+.btn-labels span {
+  font-size: 11px;
+  color: #555;
+  text-align: center;
+}
+
+.w54 { width: 54px; }
+.w72 { width: 72px; }
+
+.session-info {
+  margin-top: 1.5rem;
+  font-size: 12px;
+  color: #444;
+}
+
+.session-info span {
+  color: #6c5ce7;
+}
